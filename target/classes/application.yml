@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: ai-chatbot
+
+server:
+  port: 8080
+
+# OpenAI Configuration
+openai:
+  api:
+    key: ${OPENAI_API_KEY:your-api-key-here}
+    timeout: 60
+
+# Logging
+logging:
+  level:
+    com.demo.aichatbot: INFO
+    com.theokanning.openai: WARN
+  pattern:
+    console: '%d{yyyy-MM-dd HH:mm:ss} - %msg%n'
